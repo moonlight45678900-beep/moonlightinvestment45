@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — MoonlightInv Ltd</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+      <div class="brand">
+        <img src="moonlightinv. logo.jpg" alt="" style="max-width: 50px;">
+        <div>
+          <h1>MoonlightInv Ltd</h1>
+          <div class="muted">Trusted mining &amp; investment platform</div>
+        </div>
+      </div>
+
+      <!-- hamburger -->
+  <div id="mlBtn" class="ml-mobile-btn" aria-label="Open menu" role="button">☰</div>
+
+  <!-- backdrop -->
+  <div id="mlBackdrop" class="ml-backdrop" aria-hidden="true"></div>
+
+  <!-- mobile nav -->
+  <nav id="mlNav" class="ml-mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <button id="mlClose" class="ml-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Affiliates.html">Affiliates</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+
+
+    <li class="auth-btns">
+        <a href="register.html" class="signupbt">Sign Up</a>
+        <a href="login.html" class="loginbt">Login</a>
+      </li>
+  </nav>
+
+      <nav class="desktop" aria-label="Primary navigation">
+        <a class="muted" href="index.html">Home</a>
+        <a class="muted" href="About.html">About</a>
+        <a class="muted" href="Affiliates.html">Affiliates</a>
+        <a class="muted" href="contact.html">Contact</a>
+        <a class="muted" href="faq.html">FAQ</a>
+        <a href="register.html" style="color: black;">Create account</a>
+        <a href="login.html" style="color: black; border: 2px solid blue;">Login</a>
+      </nav>
+      <section class="trs">
+    </section><br><br>
+
+    
+    <style>
+/* reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(90deg, #0f2b7a 50%, #5b5b78 100%, blue, #08103a 10%);
+      color: #fff;
+      overflow-x: hidden; /* avoid horizontal scroll that breaks mobile menu */
+    }
+
+    /* -------- Mobile menu button (hamburger) -------- */
+    .ml-mobile-btn {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 2002;
+      background: rgba(0,0,0,0.45);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 20px;
+      cursor: pointer;
+      display: none; /* shown only on small screens via media */
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.06);
+      user-select: none;
+    }
+
+    /* -------- Backdrop -------- */
+    .ml-backdrop {
+      position: fixed;
+      inset: 0; /* top:0;left:0;right:0;bottom:0; */
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(3px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .25s ease;
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    /* -------- Sliding nav panel -------- */
+    .ml-mobile-nav {
+      position: fixed;
+      top: 0;
+      right: -280px; /* hidden off-screen */
+      width: 260px;
+      height: 100%;
+      background: linear-gradient(180deg,#08173a 0%, #0a254f 100%);
+      box-shadow: -6px 0 20px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 60px 18px 20px 18px;
+      transition: right .28s cubic-bezier(.2,.9,.3,1);
+      z-index: 2001;
+    }
+
+    .ml-mobile-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      padding: 10px 8px;
+      border-radius: 8px;
+    }
+
+    .ml-mobile-nav a:hover { background: rgba(255,255,255,0.03); }
+
+    /* close button inside nav */
+    .ml-close {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      background: transparent;
+      color: #fff;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* When body has this class the menu is open */
+    body.ml-menu-open .ml-backdrop {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+    body.ml-menu-open .ml-mobile-nav {
+      right: 0;
+    }
+
+    /* Show hamburger only on mobile size */
+    @media (max-width: 768px) {
+      .ml-mobile-btn { display: block; }
+    }
+
+    /* Demo content so you can see it under the menu */
+    .page {
+      padding: 24px;
+      max-width: 720px;
+      margin: 56px auto;
+      line-height: 1.5;
+    }
+
+    .cta {
+      display:inline-block;
+      margin-top:18px;
+      padding: 10px 16px;
+      border-radius: 20px;
+      background: #ff2b2b;
+      color: #fff;
+      text-decoration: none;
+    }
+    </style>
+
+    <div id="loader">
+    <img src="moonlightinv. logo.jpg" alt="Loading..." class="loader-logo">
+</div>
+
+    <div id="mobileBackdrop"></div>
+
+      <!-- Small controls for demo -->
+      <div style="display:flex;gap:8px;align-items:center"></div>
+    </header>
+    
+    <img src="picture of sun.png" onclick="toggleMode()" style="max-width: 50px; cursor: pointer;">Switch Dark Mode</img>
+  <main>
+
+    <div class="ifmt">
+      <h1>Information about MoonlightInv.Ltd</h1>
+    <p>All the information you need and want to know about our company.</p>
+
+    <p>How can we manage your money, and how to extract your profits easily.</p>
+    </div>
+    <section class="mining-machines">
+  <h2> Our High-Efficiency Bitcoin Mining Machines</h2>
+  <div class="machine-gallery">
+    <div class="machine-item">
+      <img src="mine machine.png" alt="Bitcoin Mining Machine 1">
+      <h3>Model A</h3>
+      <p>High efficiency, low energy consumption. Great for large scale operations.</p>
+    </div>
+    <div class="machine-item">
+      <img src="mine machine 2.png" alt="Bitcoin Mining Machine 2">
+      <h3>Model B</h3>
+      <p>Compact design with outstanding hash rate for efficient mining.</p>
+    </div>
+    <div class="machine-item">
+      <img src="mine machine 3.png" alt="Bitcoin Mining Machine 3">
+      <h3>Model C</h3>
+      <p>Best for long-term mining with a durable build and low power cost.</p>
+    </div>
+    <div class="machine-item">
+  <img src="mine machine 4.png" alt="Bitcoin Mining Machine 4">
+  <h3>[Model D]</h3>
+  <p>The most advanced machine designed for both scalability and high efficiency. Perfect for large-scale operations.</p>
+  </div>
+</div>
+</section><br><br>
+
+    <section class="abt-table">
+  <div class="abt-table-container">
+
+    <div class="stat-box">
+      <h2>15+</h2>
+      <p>Experience Years</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>5680</h2>
+      <p>Online Service Days</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>7+</h2>
+      <p>Online Mining Software</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>18+</h2>
+      <p>Support Agents</p>
+    </div>
+    
+    <div class="stat-box">
+      <h2>20+</h2>
+      <p>Online Hours</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>7</h2>
+      <p>Business Days a Week</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>24/7</h2>
+      <p>Customer Support</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>24/7</h2>
+      <p>Customer</p>
+    </div>
+  </div>
+</section><br><br>
+   
+
+  </main>
+  <!-- HERO -->
+<header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>About MoonlightInv Ltd</h1>
+        <p>Your trusted gateway into smart cryptocurrency investments and blockchain wealth opportunities.</p>
+        <p>MoonlightInv Ltd. is a leading innovator in the Bitcoin mining industry. Founded with the mission to provide high-efficiency mining machines and solutions, our company aims to revolutionize the world of cryptocurrency mining by combining cutting-edge technology with sustainable practices. We specialize in the design, development, and distribution of high-performance Bitcoin mining hardware that maximizes profitability while reducing energy consumption.</p>
+        <h3>Our Vision</h3>
+        <p>At MoonlightInv Ltd., we envision a future where cryptocurrency mining is sustainable, efficient, and accessible to everyone. Our goal is to continue pushing the boundaries of technology to provide miners with tools that are not only powerful but also environmentally friendly. By leading the charge in mining innovation, we aim to help individuals and enterprises thrive in the fast-growing world of digital currencies.</p>
+        <h3>Mission Statement</h3>
+        <p>Our mission is simple: to create the most energy-efficient Bitcoin mining machines that maximize both profit and environmental responsibility. With a commitment to quality and sustainability, we aim to empower our clients to achieve higher performance with lower operational costs. MoonlightInv Ltd. is dedicated to being at the forefront of the crypto mining revolution, offering unparalleled service and innovative solutions to our customers worldwide.</p>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="about">
+    <div class="about-img">
+        <img src="digit.png" alt="Crypto Investment">
+    </div>
+    <div class="about-text">
+        <h2>Who We Are</h2>
+        <p>
+            MoonlightInv Ltd is a global digital asset investment company providing secure, transparent, 
+            and highly profitable crypto investment solutions. We specialize in automated trading, blockchain 
+            asset management, staking, mining pools, DeFi projects, and long-term cryptocurrency portfolio growth.
+        </p>
+        <p>
+            Our platform combines advanced trading bots, institutional-grade technology, and professional fund 
+            managers to help investors maximize returns in the fast-growing blockchain economy.
+        </p>
+    </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="services">
+    <h2>What We Do</h2>
+    <div class="service-container">
+
+        <div class="service-box">
+            <img src="https://img.icons8.com/fluency/256/bitcoin.png" alt="">
+            <h3>Crypto Trading</h3>
+            <p>Automated and manual trading using advanced AI bots and market algorithms.</p>
+        </div>
+
+        <div class="service-box">
+            <img src="https://img.icons8.com/fluency/256/blockchain-technology.png" alt="">
+            <h3>Blockchain Investments</h3>
+            <p>Invest in top blockchain projects, DeFi protocols, and future-driven technologies.</p>
+        </div>
+
+        <div class="service-box">
+            <img src="https://img.icons8.com/fluency/256/coins.png" alt="">
+            <h3>Staking & Yield Farming</h3>
+            <p>Earn stable passive income through staking pools and trusted yield programs.</p>
+        </div>
+
+        <div class="service-box">
+            <img src="https://img.icons8.com/fluency/256/safe.png" alt="">
+            <h3>Crypto Asset Management</h3>
+            <p>Professionally managed portfolios tailored to low, medium, or high-risk investors.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SECURITY -->
+<section class="security">
+    <h2>Your Security is Our Priority</h2>
+    <div class="security-content">
+        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=900&q=60" alt="">
+        <ul>
+            <li>✓ Encrypted user data & secure wallet technology</li>
+            <li>✓ Multi-layer authentication & anti-fraud systems</li>
+            <li>✓ Real-time monitoring & risk management</li>
+            <li>✓ Full transparency and guaranteed withdrawal processing</li>
+            <li>✓ Licensed and compliant operations</li>
+        </ul>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="statss">
+    <div class="stat-box">
+        <h2>$50M+</h2>
+        <p>Total Assets Managed</p>
+    </div>
+    <div class="stat-box">
+        <h2>20K+</h2>
+        <p>Active Investors Worldwide</p>
+    </div>
+    <div class="stat-box">
+        <h2>5+ Years</h2>
+        <p>Industry Experience</p>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+    <h2>Meet Our Leadership</h2><br><br><br>
+    <div class="team-container">
+
+        <div class="team-card">
+            <img src="digit.png" alt="" >
+            <h3>Dr. Adrian Cole</h3>
+            <p>CEO & Blockchain Expert</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=600&q=60" alt="">
+            <h3>Melissa Harper</h3>
+            <p>Chief Investment Strategist</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=600&q=60" alt="" >
+            <h3>James Carter</h3>
+            <p>Head of Cybersecurity</p>
+        </div>
+
+    </div>
+</section>
+<section class="mission">
+  <div class="mission-header">
+    <h2>Our Mission</h2>
+    <p>At MoonlightInv.Ltd, we strive to provide the most energy-efficient and sustainable Bitcoin mining solutions, maximizing profitability while minimizing environmental impact.</p>
+  </div>
+  
+  <div class="mission-details">
+    <h3>Our Vision for the Future</h3>
+    <p>Our goal is to innovate the mining industry by constantly pushing the boundaries of technology, helping both small and large-scale miners achieve success in the ever-evolving world of cryptocurrency.</p>
+  </div>
+
+  <div class="core-values">
+    <h3>Core Values</h3>
+    <ul>
+      <li><strong>Innovation:</strong> We continuously develop cutting-edge technology that revolutionizes the mining industry.</li>
+      <li><strong>Sustainability:</strong> We believe in a future where mining is both profitable and environmentally responsible.</li>
+      <li><strong>Integrity:</strong> We maintain transparency and honesty in every aspect of our business.</li>
+      <li><strong>Efficiency:</strong> We focus on delivering high-performance machines that use minimal energy, ensuring maximum returns for our clients.</li>
+    </ul>
+  </div>
+
+  <div class="journey">
+    <h3>Our Journey in the Crypto World</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2015</div>
+        <p>Founded with a vision to transform the Bitcoin mining industry. We set out to create energy-efficient machines that would help miners stay ahead of the curve.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2017</div>
+        <p>Developed our first prototype, a cutting-edge mining machine that offered up to 30% higher efficiency than the industry standard.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2019</div>
+        <p>Launched our flagship product, the “Model X,” which revolutionized the industry with its groundbreaking energy-saving technology.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2022</div>
+        <p>Expanded our reach globally and partnered with major mining operations, solidifying our position as an industry leader.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2025</div>
+        <p>We are now one of the most trusted names in Bitcoin mining, with an expanding range of products that continue to innovate the space.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Start Your Crypto Investment Journey Today</h2>
+    <p>Join thousands earning daily profits through automated trading and blockchain investments.</p>
+    <a href="register.html" class="cta-btn">Get Started</a>
+</section><br><br>
+
+<section class="pre-footer">
+    <div class="pre-footer-container">
+
+        <div class="pf-left">
+            <img src="moonlightinv. logo.jpg" alt="Logo" class="pf-logo">
+            <h2>MoonlightInv.Ltd</h2>
+            <p>
+                Unbeatable budgets and archives of successes make MoonlightInv.Ltd your ideal choice for investing your assets and make Unbeatable profis.
+            </p>
+            <span class="pf-vip">VIP ONLY</span>
+        </div>
+
+        <div class="pf-right">
+
+            <div class="pf-col">
+                <h3>Structure</h3>
+                <a href="index.html">Home</a>
+                <a href="About.html">About</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Subpages</h3>
+                <a href="Affiliates.html">Affiliates</a>
+                <a href="contact.html">Contacts</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Informations</h3>
+                <a href="faq.html">Frequently Questions</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+      &copy; <span id="year"></span> 
+
+MoonlightInv.Ltd All Rights Reserved.
+
+Terms of use/ Usage policy
+
+  </footer>
+  <script>
+    window.addEventListener("load", function () {
+        setTimeout(() => {
+            document.getElementById("loader").style.display = "none";
+        }, 3000); // 3000ms = 3 seconds
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const body = document.body;
+      const btn = document.getElementById('mlBtn');
+      const backdrop = document.getElementById('mlBackdrop');
+      const nav = document.getElementById('mlNav');
+      const closeBtn = document.getElementById('mlClose');
+
+      function openMenu() {
+        body.classList.add('ml-menu-open');
+        // accessibility
+        nav.setAttribute('aria-hidden', 'false');
+        backdrop.setAttribute('aria-hidden', 'false');
+      }
+      function closeMenu() {
+        body.classList.remove('ml-menu-open');
+        nav.setAttribute('aria-hidden', 'true');
+        backdrop.setAttribute('aria-hidden', 'true');
+      }
+
+      btn.addEventListener('click', openMenu);
+      backdrop.addEventListener('click', closeMenu);
+      closeBtn.addEventListener('click', closeMenu);
+
+      // close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+      });
+
+      // optional: close the menu when clicking any nav link (mobile UX)
+      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    });
+   
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management - MoonlightINV</title>
+    <link rel="stylesheet" href="user_management.css">
+</head>
+<body>
+
+    <div class="um-sidebar">
+        <h2>🌙 MoonlightINV</h2>
+
+        <ul class="um-menu">
+            <li>Dashboard</li>
+            <li class="um-active">Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="um-logout">Logout</li>
+        </ul>
+    </div>
+
+    <div class="um-main">
+        <div class="um-topbar">
+            <h1>User Management</h1>
+            <div class="um-userbox">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="um-search">
+            <input type="text" placeholder="Search users..." class="um-search-bar">
+            <button class="um-btn-search">Search</button>
+        </div>
+
+        <div class="um-table-wrapper">
+            <table class="um-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1245</td>
+                        <td>John Doe</td>
+                        <td>johndoe@gmail.com</td>
+                        <td><span class="um-badge um-active">Active</span></td>
+                        <td>
+                            <button class="um-btn um-edit">Edit</button>
+                            <button class="um-btn um-deactivate">Deactivate</button>
+                            <button class="um-btn um-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#1246</td>
+                        <td>Alice Johnson</td>
+                        <td>alice.j@gmail.com</td>
+                        <td><span class="um-badge um-inactive">Inactive</span></td>
+                        <td>
+                            <button class="um-btn um-edit">Edit</button>
+                            <button class="um-btn um-deactivate">Deactivate</button>
+                            <button class="um-btn um-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#1247</td>
+                        <td>James Smith</td>
+                        <td>james.smith@gmail.com</td>
+                        <td><span class="um-badge um-active">Active</span></td>
+                        <td>
+                            <button class="um-btn um-edit">Edit</button>
+                            <button class="um-btn um-deactivate">Deactivate</button>
+                            <button class="um-btn um-delete">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

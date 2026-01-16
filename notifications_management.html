@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications Management - MoonlightINV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="felo-admin-sidebar">
+        <h2>🌙 moonlightinv</h2>
+        <ul class="felo-sidebar-nav">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Notifications</li>
+            <li>Settings</li>
+            <li class="felo-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="felo-admin-main">
+        <div class="felo-header">
+            <h1>Notifications Management</h1>
+            <div class="felo-admin-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="felo-notification-filter-container">
+            <input type="text" class="felo-notification-search" placeholder="Search by User or Notification ID">
+            
+            <select id="filter-notification-status" class="felo-notification-filter">
+                <option value="">Filter by Status</option>
+                <option value="sent">Sent</option>
+                <option value="read">Read</option>
+                <option value="unread">Unread</option>
+            </select>
+            
+            <button class="felo-btn-apply-filters">Apply Filters</button>
+        </div>
+
+        <div class="felo-notification-table-container">
+            <table class="felo-notification-table">
+                <thead>
+                    <tr>
+                        <th>Notification ID</th>
+                        <th>User</th>
+                        <th>Message</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample notification rows -->
+                    <tr>
+                        <td>#1123</td>
+                        <td>John Doe</td>
+                        <td>New deposit approved</td>
+                        <td>Sent</td>
+                        <td>
+                            <button class="felo-btn-mark-read">Mark as Read</button>
+                            <button class="felo-btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#1124</td>
+                        <td>Alice Johnson</td>
+                        <td>Your withdrawal request has been processed</td>
+                        <td>Read</td>
+                        <td>
+                            <button class="felo-btn-mark-read" disabled>Read</button>
+                            <button class="felo-btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#1125</td>
+                        <td>Charlie Brown</td>
+                        <td>Account verification completed</td>
+                        <td>Unread</td>
+                        <td>
+                            <button class="felo-btn-mark-read">Mark as Read</button>
+                            <button class="felo-btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Affiliate Program - MoonlightInv Ltd.</title>
+    <link rel="stylesheet" href="style.css">
+  <header>
+      <div class="brand">
+        <img src="moonlightinv. logo.jpg" alt="" style="max-width: 50px;">
+        <div>
+          <h1>MoonlightInv Ltd</h1>
+          <div class="muted">Trusted mining &amp; investment platform</div>
+        </div>
+      </div>
+
+      <!-- hamburger -->
+  <div id="mlBtn" class="ml-mobile-btn" aria-label="Open menu" role="button">☰</div>
+
+  <!-- backdrop -->
+  <div id="mlBackdrop" class="ml-backdrop" aria-hidden="true"></div>
+
+  <!-- mobile nav -->
+  <nav id="mlNav" class="ml-mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <button id="mlClose" class="ml-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Affiliates.html">Affiliates</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+
+
+    <li class="auth-btns">
+        <a href="register.html" class="signupbt">Sign Up</a>
+        <a href="login.html" class="loginbt">Login</a>
+      </li>
+  </nav>
+
+      <nav class="desktop" aria-label="Primary navigation">
+        <a class="muted" href="index.html">Home</a>
+        <a class="muted" href="About.html">About</a>
+        <a class="muted" href="Affiliates.html">Affiliates</a>
+        <a class="muted" href="contact.html">Contact</a>
+        <a class="muted" href="faq.html">FAQ</a>
+        <a href="register.html" style="color: black;">Create account</a>
+        <a href="login.html" style="color: black; border: 2px solid blue;">Login</a>
+      </nav>
+      <section class="trs">
+    </section><br><br>
+
+
+    
+    <div id="mobileBackdrop"></div>
+
+    <div id="loader">
+
+    <img src="moonlightinv. logo.jpg" alt="Loading..." class="loader-logo">
+</div>
+
+      <!-- Small controls for demo -->
+      <div style="display:flex;gap:8px;align-items:center"></div>
+    </header>
+    <img src="picture of sun.png" onclick="toggleMode()" style="max-width: 50px; cursor: pointer;">Switch Dark Mode</img>
+</head>
+<body>
+
+    <style>
+/* reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(90deg, #0f2b7a 50%, #5b5b78 100%, blue, #08103a 10%);
+      color: #fff;
+      overflow-x: hidden; /* avoid horizontal scroll that breaks mobile menu */
+    }
+
+    /* -------- Mobile menu button (hamburger) -------- */
+    .ml-mobile-btn {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 2002;
+      background: rgba(0,0,0,0.45);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 20px;
+      cursor: pointer;
+      display: none; /* shown only on small screens via media */
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.06);
+      user-select: none;
+    }
+
+    /* -------- Backdrop -------- */
+    .ml-backdrop {
+      position: fixed;
+      inset: 0; /* top:0;left:0;right:0;bottom:0; */
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(3px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .25s ease;
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    /* -------- Sliding nav panel -------- */
+    .ml-mobile-nav {
+      position: fixed;
+      top: 0;
+      right: -280px; /* hidden off-screen */
+      width: 260px;
+      height: 100%;
+      background: linear-gradient(180deg,#08173a 0%, #0a254f 100%);
+      box-shadow: -6px 0 20px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 60px 18px 20px 18px;
+      transition: right .28s cubic-bezier(.2,.9,.3,1);
+      z-index: 2001;
+    }
+
+    .ml-mobile-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      padding: 10px 8px;
+      border-radius: 8px;
+    }
+
+    .ml-mobile-nav a:hover { background: rgba(255,255,255,0.03); }
+
+    /* close button inside nav */
+    .ml-close {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      background: transparent;
+      color: #fff;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* When body has this class the menu is open */
+    body.ml-menu-open .ml-backdrop {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+    body.ml-menu-open .ml-mobile-nav {
+      right: 0;
+    }
+
+    /* Show hamburger only on mobile size */
+    @media (max-width: 768px) {
+      .ml-mobile-btn { display: block; }
+    }
+
+    /* Demo content so you can see it under the menu */
+    .page {
+      padding: 24px;
+      max-width: 720px;
+      margin: 56px auto;
+      line-height: 1.5;
+    }
+
+    .cta {
+      display:inline-block;
+      margin-top:18px;
+      padding: 10px 16px;
+      border-radius: 20px;
+      background: #ff2b2b;
+      color: #fff;
+      text-decoration: none;
+    }
+    </style>
+
+    <!-- Hero Section -->
+    <section class="herop">
+        <h1>Join the MoonlightInv Ltd. Affiliate Program</h1>
+        <p>Earn commissions by referring people to the most efficient Bitcoin mining machines in the industry. Start promoting today and grow your income with MoonlightInv Ltd.</p><br><br>
+        <div class="affiliate-btn-box">
+    <a href="#affiliate-signup" class="affiliate-btn">Become an Affiliate</a>
+    </div>
+
+    </section>
+
+    <!-- Affiliate Program Details -->
+    <section class="affiliate-program">
+        <h2>Why Join Our Affiliate Program?</h2>
+        <p>As an affiliate of MoonlightInv Ltd., you can earn passive income by referring others to our innovative Bitcoin mining solutions.</p>
+
+        <h3>How It Works</h3>
+        <ul>
+            <li><strong>Sign Up:</strong> Create an account in minutes.</li>
+            <li><strong>Get Your Link:</strong> Receive your unique affiliate link.</li>
+            <li><strong>Promote:</strong> Share your link via social media, your website, or email.</li>
+            <li><strong>Earn Commissions:</strong> You earn a commission on each sale made through your link.</li>
+        </ul>
+
+        <h3>Benefits of Being an Affiliate</h3>
+        <ul>
+            <li><strong>Generous Commissions:</strong> Earn a competitive commission rate for each sale.</li>
+            <li><strong>Easy Promotion:</strong> With our high-demand products, promoting is easy!</li>
+            <li><strong>Track Your Earnings:</strong> Access a dashboard to monitor your performance.</li>
+            <li><strong>No Cost to Join:</strong> Free to sign up and start earning.</li>
+        </ul>
+
+        <h3>Commission Structure</h3>
+        <ul>
+            <li><strong>Standard Commission:</strong> Earn 10% per sale.</li>
+            <li><strong>Bonus Commission:</strong> Earn additional bonuses for referring multiple customers.</li>
+            <li><strong>Recurring Revenue:</strong> Get paid for repeat customer purchases!</li>
+        </ul>
+    </section>
+
+    <!-- Affiliate Sign-Up Form -->
+    <section id="affiliate-signup" class="affiliate-program">
+        <h2>Sign Up as an Affiliate</h2>
+        <p>Fill out the form below to join the MoonlightInv Ltd. Affiliate Program and start earning commissions today.</p>
+        
+        <form action="/submit-affiliate-registration" method="POST" class="affiliate-form">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="payment-method">Payment Method:</label>
+            <select id="payment-method" name="payment-method" required>
+                <option value="paypal">PayPal</option>
+                <option value="bank-transfer">Bank Transfer</option>
+            </select>
+
+            <button type="submit">Register as an Affiliate</button>
+        </form>
+    </section>
+    <script>
+      window.addEventListener("load", function () {
+        setTimeout(() => {
+            document.getElementById("loader").style.display = "none";
+        }, 3000); // 3000ms = 3 seconds
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const body = document.body;
+      const btn = document.getElementById('mlBtn');
+      const backdrop = document.getElementById('mlBackdrop');
+      const nav = document.getElementById('mlNav');
+      const closeBtn = document.getElementById('mlClose');
+
+      function openMenu() {
+        body.classList.add('ml-menu-open');
+        // accessibility
+        nav.setAttribute('aria-hidden', 'false');
+        backdrop.setAttribute('aria-hidden', 'false');
+      }
+      function closeMenu() {
+        body.classList.remove('ml-menu-open');
+        nav.setAttribute('aria-hidden', 'true');
+        backdrop.setAttribute('aria-hidden', 'true');
+      }
+
+      btn.addEventListener('click', openMenu);
+      backdrop.addEventListener('click', closeMenu);
+      closeBtn.addEventListener('click', closeMenu);
+
+      // close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+      });
+
+      // optional: close the menu when clicking any nav link (mobile UX)
+      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    });
+   
+
+    </script>
+    
+    <script src="script.js"></script>
+
+    <section class="pre-footer">
+    <div class="pre-footer-container">
+
+        <div class="pf-left">
+            <img src="moonlightinv. logo.jpg" alt="Logo" class="pf-logo">
+            <h2>MoonlightInv.Ltd</h2>
+            <p>
+                Unbeatable budgets and archives of successes make MoonlightInv.Ltd your ideal choice for investing your assets and make Unbeatable profis.
+            </p>
+            <span class="pf-vip">VIP ONLY</span>
+        </div>
+
+        <div class="pf-right">
+
+            <div class="pf-col">
+                <h3>Structure</h3>
+                <a href="index.html">Home</a>
+                <a href="About.html">About</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Subpages</h3>
+                <a href="Affiliates.html">Affiliates</a>
+                <a href="contact.html">Contacts</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Informations</h3>
+                <a href="faq.html">Frequently Questions</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+    
+    <footer>
+      &copy; <span id="year"></span> 
+
+MoonlightInv.Ltd All Rights Reserved.
+
+Terms of use/ Usage policy
+
+    </footer>
+
+</body>
+</html>

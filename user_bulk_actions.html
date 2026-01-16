@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Bulk Actions - MoonlightINV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="um-sidebar-container">
+        <h2>🌙 MoonlightINV</h2>
+        <ul class="um-sidebar-menu-list">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="um-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="um-main-container">
+        <div class="um-header-container">
+            <h1>User Management - Bulk Actions</h1>
+            <div class="um-admin-info">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="um-bulk-actions-container">
+            <div class="um-bulk-actions-header">
+                <button class="um-action-btn" id="activate-all">Activate All</button>
+                <button class="um-action-btn" id="deactivate-all">Deactivate All</button>
+                <button class="um-action-btn" id="delete-all">Delete All</button>
+            </div>
+
+            <div class="um-user-table-container">
+                <table class="um-user-table">
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox" id="select-all-users" class="um-checkbox-select-all"> Select All</th>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox" class="user-select um-user-select-checkbox"></td>
+                            <td>#1245</td>
+                            <td>John Doe</td>
+                            <td>johndoe@gmail.com</td>
+                            <td><span class="um-badge-active-status">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="user-select um-user-select-checkbox"></td>
+                            <td>#1246</td>
+                            <td>Alice Johnson</td>
+                            <td>alice.j@gmail.com</td>
+                            <td><span class="um-badge-inactive-status">Inactive</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="user-select um-user-select-checkbox"></td>
+                            <td>#1247</td>
+                            <td>James Smith</td>
+                            <td>james.smith@gmail.com</td>
+                            <td><span class="um-badge-active-status">Active</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

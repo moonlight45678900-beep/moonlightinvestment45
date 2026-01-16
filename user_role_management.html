@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Role Management - Mellow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mellow-admin-sidebar">
+        <h2>🌙 MellowINV</h2>
+        <ul class="mellow-sidebar-nav">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="mellow-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="mellow-admin-main">
+        <div class="mellow-header">
+            <h1>Manage Users - Assign Roles</h1>
+            <div class="mellow-admin-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="mellow-search-filter-container">
+            <input type="text" id="search-users" class="mellow-search-input" placeholder="Search by Username or Email">
+            
+            <div class="mellow-filter-container">
+                <select id="filter-role" class="mellow-filter-select">
+                    <option value="">Select Role</option>
+                    <option value="admin">Admin</option>
+                    <option value="user">User</option>
+                    <option value="moderator">Moderator</option>
+                </select>
+                
+                <select id="filter-status" class="mellow-filter-select">
+                    <option value="">Select Status</option>
+                    <option value="active">Active</option>
+                    <option value="inactive">Inactive</option>
+                </select>
+                
+                <button class="mellow-btn-filter">Apply Filters</button>
+            </div>
+        </div>
+
+        <div class="mellow-user-table">
+            <table class="mellow-role-table">
+                <thead>
+                    <tr>
+                        <th>User ID</th>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- User rows will be populated here based on search/filter -->
+                    <tr>
+                        <td>#1245</td>
+                        <td>John Doe</td>
+                        <td>johndoe@gmail.com</td>
+                        <td>Admin</td>
+                        <td>Active</td>
+                        <td><button class="mellow-btn-update-role">Update Role</button></td>
+                    </tr>
+                    <tr>
+                        <td>#1246</td>
+                        <td>Alice Johnson</td>
+                        <td>alice.j@gmail.com</td>
+                        <td>User</td>
+                        <td>Inactive</td>
+                        <td><button class="mellow-btn-update-role">Update Role</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

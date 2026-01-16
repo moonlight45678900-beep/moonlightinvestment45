@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Management - MoonlightINV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="um-sidebar-section">
+        <h2>🌙 MoonlightINV</h2>
+        <ul class="um-sidebar-menu">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li class="um-active">Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="um-logout-section">Logout</li>
+        </ul>
+    </div>
+
+    <div class="um-main-section">
+        <div class="um-topbar-section">
+            <h1>Transaction Management</h1>
+            <div class="um-userbox-section">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="um-search-section">
+            <input type="text" placeholder="Search transactions..." class="um-search-bar">
+            <button class="um-search-btn">Search</button>
+        </div>
+
+        <div class="um-filters-section">
+            <select class="um-filter-status">
+                <option value="all">All Status</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+                <option value="failed">Failed</option>
+            </select>
+        </div>
+
+        <div class="um-table-wrapper-section">
+            <table class="um-transaction-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#TX12345</td>
+                        <td>Deposit</td>
+                        <td>$500</td>
+                        <td><span class="um-badge-pending">Pending</span></td>
+                        <td>
+                            <button class="um-btn-approve">Approve</button>
+                            <button class="um-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#TX12346</td>
+                        <td>Withdrawal</td>
+                        <td>$300</td>
+                        <td><span class="um-badge-completed">Completed</span></td>
+                        <td>
+                            <button class="um-btn-view">View</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#TX12347</td>
+                        <td>Deposit</td>
+                        <td>$1000</td>
+                        <td><span class="um-badge-failed">Failed</span></td>
+                        <td>
+                            <button class="um-btn-approve">Approve</button>
+                            <button class="um-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

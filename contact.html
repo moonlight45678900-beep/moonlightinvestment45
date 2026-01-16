@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — MoonlightInv Ltd</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+      <div class="brand">
+        <img src="moonlightinv. logo.jpg" alt="" style="max-width: 50px;">
+        <div>
+          <h1>MoonlightInv Ltd</h1>
+          <div class="muted">Trusted mining &amp; investment platform</div>
+        </div>
+      </div>
+
+      <!-- hamburger -->
+  <div id="mlBtn" class="ml-mobile-btn" aria-label="Open menu" role="button">☰</div>
+
+  <!-- backdrop -->
+  <div id="mlBackdrop" class="ml-backdrop" aria-hidden="true"></div>
+
+  <!-- mobile nav -->
+  <nav id="mlNav" class="ml-mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <button id="mlClose" class="ml-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Affiliates.html">Affiliates</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+
+
+    <li class="auth-btns">
+        <a href="register.html" class="signupbt">Sign Up</a>
+        <a href="login.html" class="loginbt">Login</a>
+      </li>
+  </nav>
+
+      <nav class="desktop" aria-label="Primary navigation">
+        <a class="muted" href="index.html">Home</a>
+        <a class="muted" href="About.html">About</a>
+        <a class="muted" href="Affiliates.html">Affiliates</a>
+        <a class="muted" href="contact.html">Contact</a>
+        <a class="muted" href="faq.html">FAQ</a>
+        <a href="register.html" style="color: black;">Create account</a>
+        <a href="login.html" style="color: black; border: 2px solid blue;">Login</a>
+      </nav>
+      <section class="trs">
+    </section><br><br>
+      <!-- Small controls for demo -->
+      <div style="display:flex;gap:8px;align-items:center"></div>
+    </header>
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact Us - MoonlightInv Ltd.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <div id="loader">
+    <img src="moonlightinv. logo.jpg" alt="Loading..." class="loader-logo">
+</div>
+    <style>
+        
+        /* Global Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fc;
+            color: #333;
+        }
+
+        /* Header Section */
+        header {
+            background-color: 
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .contact-section p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: lightgray;
+        }
+
+        /* Contact Form Styles */
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form label {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            text-align: left;
+            color: #333;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            height: 150px;
+        }
+
+        .contact-form button {
+            background-color: #007BFF;
+            color: white;
+            font-size: 1.1rem;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            grid-column: span 2;
+        }
+
+        .contact-form button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Map Section */
+        .map-section {
+            margin-top: 40px;
+            max-width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form button {
+                grid-column: span 1;
+            }
+
+            .contact-section h2 {
+                font-size: 2rem;
+            }
+
+            .contact-section p {
+                font-size: 1rem;
+            }
+        }
+        .map h3{
+          color: aqua;
+          font-size: 1.5rem;
+          font-family: 'Times New Roman', Times, serif;
+        }
+        /* FAQ Section Styles */
+.faq-section {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+.faq-section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.faq-item {
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h4 {
+    font-size: 1.2rem;
+    color: #007BFF;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    font-size: 1rem;
+    color: #555;
+}
+/* Office Locations Styles */
+.locations-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.locations-section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.location-item {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.location-item h4 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.location-item p {
+    font-size: 1rem;
+    color: #7a7a7a;
+    margin-bottom: 10px;
+}
+
+.location-item a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: 500;
+}
+/* Social Media Section Styles */
+.social-media-section {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.social-media-section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.social-media-section p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #7a7a7a;
+}
+
+.social-media-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    font-size: 1.2rem;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50%;
+    background-color: #007BFF;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #0056b3;
+}
+
+.social-icon.facebook {
+    background-color: #3b5998;
+}
+
+.social-icon.twitter {
+    background-color: #00acee;
+}
+
+.social-icon.linkedin {
+    background-color: #0e76a8;
+}
+
+.social-icon.instagram {
+    background-color: #e4405f;
+}
+/* Business Hours Styles */
+.business-hours-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.business-hours-section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.hours-item {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hours-item h4 {
+    font-size: 1.2rem;
+    color: #007BFF;
+    margin-bottom: 5px;
+}
+
+.hours-item p {
+    font-size: 1rem;
+    color: #555;
+}
+
+
+    </style>
+</head>
+<body>
+
+    
+    <div id="mobileBackdrop"></div>
+
+    <img src="picture of sun.png" onclick="toggleMode()" style="max-width: 50px; cursor: pointer;">Switch Dark Mode</img>
+    <!-- Header Section -->
+    <header>
+        <h1>Contact MoonlightInv Ltd.</h1>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <h2>We’d Love to Hear From You</h2>
+        <p>If you have any questions or need support, feel free to reach out. We are here to help!</p>
+
+        <!-- Contact Form -->
+        <form class="contact-form" action="/submit-contact-form" method="POST">
+            <div>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required placeholder="Your Full Name">
+            </div>
+            <div>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required placeholder="Your Email Address">
+            </div>
+            <div>
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required placeholder="Subject of Your Message">
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form><br><br>
+
+        <div class="map">
+          <!-- Google Map -->
+        <h3>Find Us Here</h3>
+        <iframe class="map-section" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d252634.10570026543!2d-122.3999720534679!3d37.78302859143604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809e515d8b01%3A0xe5859b4377c67c2f!2sSan%20Francisco%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1613598227227!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+        </div><br><br>
+        <!-- FAQ Section -->
+<section class="faq-section">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item">
+        <h4>How can I purchase your mining machines?</h4>
+        <p>Simply visit our product page and choose the model you’re interested in. You can make a purchase directly through our website or contact us for a customized quote.</p>
+    </div>
+    <div class="faq-item">
+        <h4>Do you offer international shipping?</h4>
+        <p>Yes, we offer international shipping. Shipping fees may vary based on your location. Feel free to reach out for more details.</p>
+    </div>
+    <div class="faq-item">
+        <h4>What kind of warranty do you offer on your products?</h4>
+        <p>We provide a one-year warranty on all our Bitcoin mining machines. This covers any manufacturing defects. Please contact us for more information about our warranty policy.</p>
+    </div>
+</section>
+      <!-- Office Locations Section -->
+<section class="locations-section">
+    <h3>Our Offices</h3>
+    <div class="location-item">
+        <h4>San Francisco, USA</h4>
+        <p>123 Market St, San Francisco, CA, USA</p>
+        <a href="https://www.google.com/maps?q=123+Market+St,+San+Francisco,+CA,+USA" target="_blank">View on Map</a>
+    </div>
+    <div class="location-item">
+        <h4>Lagos, Nigeria</h4>
+        <p>456 Tech Ave, Lagos, Nigeria</p>
+        <a href="https://www.google.com/maps?q=456+Tech+Ave,+Lagos,+Nigeria" target="_blank">View on Map</a>
+    </div>
+</section>
+<!-- Social Media Links Section -->
+<section class="social-media-section">
+    <h3>Connect With Us</h3>
+    <p>Follow us on social media to stay up to date with the latest news, promotions, and product launches.</p>
+
+    <div class="social-media-links">
+    <a href="https://facebook.com/moonlightinv" target="_blank" class="social-icon facebook">Facebook</a>
+    <a href="https://twitter.com/moonlightinv" target="_blank" class="social-icon twitter">Twitter</a>
+    <a href="https://linkedin.com/company/moonlightinv" target="_blank" class="social-icon linkedin">LinkedIn</a>
+    <a href="https://instagram.com/moonlightinv" target="_blank" class="social-icon instagram">Instagram</a>
+</div>
+
+</section>
+<!-- Business Hours Section -->
+<section class="business-hours-section">
+    <h3>Our Business Hours</h3>
+    <div class="hours-item">
+        <h4>Monday to Friday:</h4>
+        <p>9:00 AM - 6:00 PM</p>
+    </div>
+    <div class="hours-item">
+        <h4>Saturday:</h4>
+        <p>10:00 AM - 2:00 PM</p>
+    </div>
+    <div class="hours-item">
+        <h4>Sunday:</h4>
+        <p>Closed</p>
+    </div>
+</section>
+<!-- Tawk.to Chat Widget -->
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/69317f250774301980b20694/1jbklhb5k';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+
+window.addEventListener("load", function () {
+        setTimeout(() => {
+            document.getElementById("loader").style.display = "none";
+        }, 3000); // 3000ms = 3 seconds
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const body = document.body;
+      const btn = document.getElementById('mlBtn');
+      const backdrop = document.getElementById('mlBackdrop');
+      const nav = document.getElementById('mlNav');
+      const closeBtn = document.getElementById('mlClose');
+
+      function openMenu() {
+        body.classList.add('ml-menu-open');
+        // accessibility
+        nav.setAttribute('aria-hidden', 'false');
+        backdrop.setAttribute('aria-hidden', 'false');
+      }
+      function closeMenu() {
+        body.classList.remove('ml-menu-open');
+        nav.setAttribute('aria-hidden', 'true');
+        backdrop.setAttribute('aria-hidden', 'true');
+      }
+
+      btn.addEventListener('click', openMenu);
+      backdrop.addEventListener('click', closeMenu);
+      closeBtn.addEventListener('click', closeMenu);
+
+      // close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+      });
+
+      // optional: close the menu when clicking any nav link (mobile UX)
+      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    });
+   
+
+</script>
+<!--End of Tawk.to Script-->
+
+        </section>
+</body>
+</html>
+
+
+    <section class="pre-footer">
+    <div class="pre-footer-container">
+
+        <div class="pf-left">
+            <img src="moonlightinv. logo.jpg" alt="Logo" class="pf-logo">
+            <h2>MoonlightInv.Ltd</h2>
+            <p>
+                Unbeatable budgets and archives of successes make MoonlightInv.Ltd your ideal choice for investing your assets and make Unbeatable profis.
+            </p>
+            <span class="pf-vip">VIP ONLY</span>
+        </div>
+
+        <div class="pf-right">
+
+            <div class="pf-col">
+                <h3>Structure</h3>
+                <a href="index.html">Home</a>
+                <a href="About.html">About</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Subpages</h3>
+                <a href="Affiliates.html">Affiliates</a>
+                <a href="contact.html">Contacts</a>
+            </div>
+
+            <div class="pf-col">
+                <h3>Informations</h3>
+                <a href="faq.html">Frequently Questions</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+  <footer>
+      &copy; <span id="year"></span> 
+
+MoonlightInv.Ltd All Rights Reserved.
+
+Terms of use/ Usage policy
+
+    </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>

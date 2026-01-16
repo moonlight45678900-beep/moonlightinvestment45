@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Withdrawal Management - moonlightinv</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bank-admin-sidebar">
+        <h2>🌙 moonlightinv</h2>
+        <ul class="bank-sidebar-nav">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Notifications</li>
+            <li>Activity Logs</li>
+            <li>Settings</li>
+            <li class="bank-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="bank-admin-main">
+        <div class="bank-header">
+            <h1>Withdrawal Management</h1>
+            <div class="bank-admin-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="bank-withdrawal-filter-container">
+            <input type="text" class="bank-withdrawal-search" placeholder="Search by User or Withdrawal ID">
+            
+            <select id="filter-withdrawal-status" class="bank-withdrawal-filter">
+                <option value="">Filter by Status</option>
+                <option value="approved">Approved</option>
+                <option value="pending">Pending</option>
+                <option value="rejected">Rejected</option>
+            </select>
+            
+            <button class="bank-btn-apply-filters">Apply Filters</button>
+        </div>
+
+        <div class="bank-withdrawal-table-container">
+            <table class="bank-withdrawal-table">
+                <thead>
+                    <tr>
+                        <th>Withdrawal ID</th>
+                        <th>User</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample withdrawal rows -->
+                    <tr>
+                        <td>#3001</td>
+                        <td>John Doe</td>
+                        <td>$1200</td>
+                        <td>Pending</td>
+                        <td>2025-12-01 12:00:00</td>
+                        <td>
+                            <button class="bank-btn-approve">Approve</button>
+                            <button class="bank-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#3002</td>
+                        <td>Alice Johnson</td>
+                        <td>$500</td>
+                        <td>Approved</td>
+                        <td>2025-12-02 16:30:00</td>
+                        <td>
+                            <button class="bank-btn-approve" disabled>Approved</button>
+                            <button class="bank-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#3003</td>
+                        <td>Charlie Brown</td>
+                        <td>$2000</td>
+                        <td>Rejected</td>
+                        <td>2025-12-03 09:00:00</td>
+                        <td>
+                            <button class="bank-btn-approve">Approve</button>
+                            <button class="bank-btn-reject" disabled>Rejected</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

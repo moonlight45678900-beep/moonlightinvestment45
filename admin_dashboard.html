@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - MoonlightINV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="admin-sidebar">
+        <h2>🌙 MoonlightINV</h2>
+
+        <ul class="admin-menu">
+            <li class="active">Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="logout">Logout</li>
+        </ul>
+    </div>
+
+    <div class="admin-main">
+
+        <div class="admin-topbar">
+            <h1>Admin Dashboard</h1>
+            <div class="admin-userbox">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="admin-cards">
+            <div class="admin-card">
+                <h3>Total Users</h3>
+                <p class="amount">1,240</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Total Transactions</h3>
+                <p class="amount">12,000</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Pending Deposits</h3>
+                <p class="amount">$50,000</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Pending Withdrawals</h3>
+                <p class="amount">$35,000</p>
+            </div>
+        </div>
+
+        <h2 class="admin-section-title">Recent Activity</h2>
+
+        <div class="admin-table">
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+
+                <tr>
+                    <td>Dec 03, 2025</td>
+                    <td>Deposit</td>
+                    <td>$500</td>
+                    <td><span class="badge success">Completed</span></td>
+                    <td><button class="btn">View</button></td>
+                </tr>
+
+                <tr>
+                    <td>Dec 02, 2025</td>
+                    <td>Withdrawal</td>
+                    <td>$200</td>
+                    <td><span class="badge pending">Pending</span></td>
+                    <td><button class="btn">View</button></td>
+                </tr>
+
+                <tr>
+                    <td>Dec 01, 2025</td>
+                    <td>Deposit</td>
+                    <td>$300</td>
+                    <td><span class="badge failed">Failed</span></td>
+                    <td><button class="btn">View</button></td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>

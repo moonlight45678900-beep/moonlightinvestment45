@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Management - moonlightinv</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="lumba-admin-sidebar">
+        <h2>🌙 moonlightinv</h2>
+        <ul class="lumba-sidebar-nav">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Notifications</li>
+            <li>Activity Logs</li>
+            <li>Settings</li>
+            <li class="lumba-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="lumba-admin-main">
+        <div class="lumba-header">
+            <h1>Deposit Management</h1>
+            <div class="lumba-admin-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="lumba-deposit-filter-container">
+            <input type="text" class="lumba-deposit-search" placeholder="Search by User or Deposit ID">
+            
+            <select id="filter-deposit-status" class="lumba-deposit-filter">
+                <option value="">Filter by Status</option>
+                <option value="approved">Approved</option>
+                <option value="pending">Pending</option>
+                <option value="rejected">Rejected</option>
+            </select>
+            
+            <button class="lumba-btn-apply-filters">Apply Filters</button>
+        </div>
+
+        <div class="lumba-deposit-table-container">
+            <table class="lumba-deposit-table">
+                <thead>
+                    <tr>
+                        <th>Deposit ID</th>
+                        <th>User</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample deposit rows -->
+                    <tr>
+                        <td>#2001</td>
+                        <td>John Doe</td>
+                        <td>$1500</td>
+                        <td>Pending</td>
+                        <td>2025-12-01 11:00:00</td>
+                        <td>
+                            <button class="lumba-btn-approve">Approve</button>
+                            <button class="lumba-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#2002</td>
+                        <td>Alice Johnson</td>
+                        <td>$3000</td>
+                        <td>Approved</td>
+                        <td>2025-12-02 14:30:00</td>
+                        <td>
+                            <button class="lumba-btn-approve" disabled>Approved</button>
+                            <button class="lumba-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#2003</td>
+                        <td>Charlie Brown</td>
+                        <td>$500</td>
+                        <td>Rejected</td>
+                        <td>2025-12-03 16:45:00</td>
+                        <td>
+                            <button class="lumba-btn-approve">Approve</button>
+                            <button class="lumba-btn-reject" disabled>Rejected</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

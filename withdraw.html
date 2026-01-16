@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Withdraw Funds | MoonlightInv Ltd</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body{
+        margin:0;
+        padding:0;
+        background:linear-gradient(135deg,#0b0f24,#060818);
+        font-family:Arial, Helvetica, sans-serif;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        color:white;
+    }
+
+    .withdraw-container{
+        width:100%;
+        max-width:420px;
+        background:#10152f;
+        padding:30px;
+        border-radius:18px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.4);
+        animation: fadeIn 0.8s ease-in-out;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:10px;
+        font-size:26px;
+    }
+
+    p{
+        text-align:center;
+        font-size:14px;
+        opacity:0.8;
+        margin-bottom:25px;
+    }
+
+    .input-group{
+        margin-bottom:18px;
+    }
+
+    label{
+        display:block;
+        margin-bottom:6px;
+        font-size:14px;
+        opacity:0.9;
+    }
+
+    input{
+        width:100%;
+        padding:14px;
+        border-radius:12px;
+        border:none;
+        outline:none;
+        background:#131a3a;
+        color:white;
+        font-size:15px;
+    }
+
+    input::placeholder{
+        color:#aaa;
+    }
+
+    .btn{
+        width:100%;
+        padding:14px;
+        border:none;
+        border-radius:14px;
+        font-size:16px;
+        font-weight:bold;
+        cursor:pointer;
+        margin-top:10px;
+        transition:0.3s;
+    }
+
+    .btn-withdraw{
+        background:#ff4d4d;
+        color:white;
+    }
+
+    .btn-withdraw:hover{
+        background:#e63b3b;
+    }
+
+    .btn-back{
+        background:#1a73e8;
+        color:white;
+        margin-top:12px;
+    }
+
+    .btn-back:hover{
+        background:#1558b0;
+    }
+
+    .note{
+        margin-top:18px;
+        font-size:12px;
+        opacity:0.7;
+        text-align:center;
+    }
+
+    @keyframes fadeIn{
+        from{opacity:0; transform:translateY(20px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<div class="withdraw-container">
+    <h2>Withdraw Funds</h2>
+    <p>Request a withdrawal from your account balance</p>
+
+    <!-- Withdrawal Form -->
+    <form action="/moonlightt/withdraw.php" method="POST">
+        <div class="input-group">
+            <label>Amount ($)</label>
+            <input 
+                type="number" 
+                name="amount" 
+                step="0.01" 
+                min="1"
+                placeholder="Enter amount"
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn btn-withdraw">
+            Withdraw
+        </button>
+    </form>
+
+    <a href="/moonlightt/dashboard.php">
+        <button class="btn btn-back">
+            Back to Dashboard
+        </button>
+    </a>
+
+    <div class="note">
+        Withdrawals are processed after admin approval.
+    </div>
+</div>
+
+</body>
+</html>

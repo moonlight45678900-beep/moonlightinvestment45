@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit & Withdrawal Management - Mana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mana-admin-sidebar">
+        <h2>🌙 ManaINV</h2>
+        <ul class="mana-sidebar-nav">
+            <li>Dashboard</li>
+            <li>Users</li>
+            <li>Transactions</li>
+            <li>Deposits</li>
+            <li>Withdrawals</li>
+            <li>Settings</li>
+            <li class="mana-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="mana-admin-main">
+        <div class="mana-header">
+            <h1>Manage Deposits & Withdrawals</h1>
+            <div class="mana-admin-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="mana-transaction-filter-container">
+            <input type="text" class="mana-transaction-search" placeholder="Search by User or Transaction ID">
+            
+            <select id="filter-transaction-status" class="mana-transaction-filter">
+                <option value="">Filter by Status</option>
+                <option value="pending">Pending</option>
+                <option value="approved">Approved</option>
+                <option value="rejected">Rejected</option>
+            </select>
+            
+            <button class="mana-btn-apply-filters">Apply Filters</button>
+        </div>
+
+        <div class="mana-transaction-table-container">
+            <table class="mana-transaction-table">
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>User</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample transaction rows -->
+                    <tr>
+                        <td>#5678</td>
+                        <td>John Doe</td>
+                        <td>$1000</td>
+                        <td>Pending</td>
+                        <td>
+                            <button class="mana-btn-approve">Approve</button>
+                            <button class="mana-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#5679</td>
+                        <td>Alice Johnson</td>
+                        <td>$200</td>
+                        <td>Approved</td>
+                        <td>
+                            <button class="mana-btn-approve" disabled>Approved</button>
+                            <button class="mana-btn-reject" disabled>Rejected</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#5680</td>
+                        <td>Charlie Brown</td>
+                        <td>$500</td>
+                        <td>Rejected</td>
+                        <td>
+                            <button class="mana-btn-approve" disabled>Approved</button>
+                            <button class="mana-btn-reject" disabled>Rejected</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

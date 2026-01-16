@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit & Withdrawal - moonlightinv</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="trap-dashboard-sidebar">
+        <h2>🌙 moonlightinv</h2>
+        <ul class="trap-sidebar-nav">
+            <li>Dashboard</li>
+            <li class="trap-active-nav-item">Deposit & Withdraw</li>
+            <li>Transactions</li>
+            <li>Account Settings</li>
+            <li class="trap-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="trap-dashboard-main">
+        <div class="trap-header">
+            <h1>Deposit & Withdrawal</h1>
+            <div class="trap-user-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="User">
+                <span>John Doe</span>
+            </div>
+        </div>
+
+        <div class="trap-deposit-withdraw-container">
+            <div class="trap-deposit-section">
+                <h3>Deposit Funds</h3>
+                <form>
+                    <label for="deposit-amount">Amount to Deposit</label>
+                    <input type="number" id="deposit-amount" name="deposit-amount" placeholder="Enter amount" required>
+                    
+                    <label for="deposit-method">Payment Method</label>
+                    <select id="deposit-method" name="deposit-method" required>
+                        <option value="bank">Bank Transfer</option>
+                        <option value="crypto">Cryptocurrency</option>
+                        <option value="card">Credit/Debit Card</option>
+                    </select>
+
+                    <button type="submit" class="trap-btn-deposit">Deposit Funds</button>
+                </form>
+            </div>
+
+            <div class="trap-withdraw-section">
+                <h3>Withdraw Funds</h3>
+                <form>
+                    <label for="withdraw-amount">Amount to Withdraw</label>
+                    <input type="number" id="withdraw-amount" name="withdraw-amount" placeholder="Enter amount" required>
+                    
+                    <label for="withdraw-method">Withdrawal Method</label>
+                    <select id="withdraw-method" name="withdraw-method" required>
+                        <option value="bank">Bank Transfer</option>
+                        <option value="crypto">Cryptocurrency</option>
+                        <option value="card">Credit/Debit Card</option>
+                    </select>
+
+                    <button type="submit" class="trap-btn-withdraw">Withdraw Funds</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="trap-transaction-history">
+            <h3>Transaction History</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1001</td>
+                        <td>Deposit</td>
+                        <td>$1,000</td>
+                        <td>Completed</td>
+                        <td>2025-12-01</td>
+                    </tr>
+                    <tr>
+                        <td>#1002</td>
+                        <td>Withdrawal</td>
+                        <td>$500</td>
+                        <td>Pending</td>
+                        <td>2025-11-28</td>
+                    </tr>
+                    <tr>
+                        <td>#1003</td>
+                        <td>Deposit</td>
+                        <td>$2,000</td>
+                        <td>Completed</td>
+                        <td>2025-11-25</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

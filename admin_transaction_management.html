@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Transaction Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bleed-dashboard-sidebar">
+        <h2>🌙 moonlightinv Admin</h2>
+        <ul class="bleed-sidebar-nav">
+            <li>Dashboard</li>
+            <li class="bleed-active-nav-item">Transaction Management</li>
+            <li>User Management</li>
+            <li>Role Management</li>
+            <li>Account Settings</li>
+            <li class="bleed-logout-item">Logout</li>
+        </ul>
+    </div>
+
+    <div class="bleed-dashboard-main">
+        <div class="bleed-header">
+            <h1>Transaction Management</h1>
+            <div class="bleed-user-profile">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </div>
+
+        <div class="bleed-filter-section">
+            <select id="transaction-filter" class="bleed-filter-select">
+                <option value="all">All Transactions</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+                <option value="failed">Failed</option>
+            </select>
+            <button class="bleed-btn-filter">Filter</button>
+        </div>
+
+        <div class="bleed-transaction-table">
+            <h3>All Transactions</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>User ID</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#2001</td>
+                        <td>#1001</td>
+                        <td>$500</td>
+                        <td>Pending</td>
+                        <td>
+                            <button class="bleed-btn-approve">Approve</button>
+                            <button class="bleed-btn-reject">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#2002</td>
+                        <td>#1002</td>
+                        <td>$300</td>
+                        <td>Completed</td>
+                        <td>
+                            <button class="bleed-btn-view">View</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#2003</td>
+                        <td>#1003</td>
+                        <td>$100</td>
+                        <td>Failed</td>
+                        <td>
+                            <button class="bleed-btn-view">View</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

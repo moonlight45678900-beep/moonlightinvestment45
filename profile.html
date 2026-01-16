@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta viewport="width=device-width, initial-scale=1.0">
+    <title>Profile Settings - MoonlightINV</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <div class="settings-sidebar">
+        <h2>🌙 MoonlightINV</h2>
+
+        <ul class="settings-menu">
+            <li>Dashboard</li>
+            <li>Investments</li>
+            <li>Deposit</li>
+            <li>Withdraw</li>
+            <li>Transactions</li>
+            <li class="active">Settings</li>
+            <li class="logout">Logout</li>
+        </ul>
+    </div>
+
+    <div class="settings-main">
+
+        <div class="settings-topbar">
+            <h1>Profile & Settings</h1>
+
+            <div class="settings-userbox">
+                <img src="https://i.ibb.co/sWWtWZf/user.png">
+                <span>Investor</span>
+            </div>
+        </div>
+
+        <div class="profile-settings-wrapper">
+
+            <!-- LEFT PROFILE CARD -->
+            <div class="profile-section">
+                <img src="https://i.ibb.co/sWWtWZf/user.png" class="profile-avatar">
+                <h3>John Doe</h3>
+                <p>Investor Type: Standard</p>
+
+                <button class="btn-profile">Change Photo</button>
+            </div>
+
+            <!-- RIGHT SETTINGS FORM -->
+            <div class="account-section">
+                <h2>Account Information</h2>
+
+                <form>
+                    <label>Full Name</label>
+                    <input type="text" value="John Doe">
+
+                    <label>Email Address</label>
+                    <input type="email" value="johndoe@gmail.com">
+
+                    <label>Phone Number</label>
+                    <input type="text" value="+234 812 345 6789">
+
+                    <label>Wallet Address (USDT)</label>
+                    <input type="text" value="0xA7...92Fd3">
+
+                    <button class="btn-save-settings">Save Changes</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- SECURITY BLOCK -->
+        <div class="security-section">
+
+            <h2>Security Settings</h2>
+
+            <label>Change Password</label>
+            <form>
+                <input type="password" placeholder="Current Password">
+                <input type="password" placeholder="New Password">
+                <input type="password" placeholder="Confirm New Password">
+                <button class="btn-save-settings">Update Password</button>
+            </form>
+
+            <hr>
+
+            <label>Two-Factor Authentication (2FA)</label>
+            <button class="btn-2fa">Enable 2FA</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
